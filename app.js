@@ -68,6 +68,41 @@ app.get('/toolkit', (req, res) => {
     console.log('toolkit')
   });
 
+      // club form
+app.get('/club', (req, res) => {
+    state={club : true}
+    console.table(req.query);
+    //console.log(json.stringify(req.query));
+    head={title:"form values"} ;
+    res.render('club', { state, head, data: req.query });
+    console.log('club')
+  });
+
+  //Bootstraps
+  app.get('/bootstrap', (req, res) => {
+    state={ bootsrap: true}
+    console.table(req.query);
+    //console.log(json.stringify(req.query));
+    head={title:"form values"} ;
+    res.render('bootstrap', { state, head, data: req.query });
+    console.log('bootstrap')
+  });
+
+
+
+
+    // values submitted
+app.get('/valuessubmitted', (req, res) => {
+    state={valuessubmited : true}
+    console.table(req.query);
+    //console.log(json.stringify(req.query));
+    head={title:"form values"} ;
+    res.render('valuessubmitted', { state, head, data: req.query });
+    console.log('valuessubmitted')
+  });
+
+
+
 
   // responsive example route
   app.get('/responsiveexample', (req, res) => {

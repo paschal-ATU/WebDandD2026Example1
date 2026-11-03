@@ -1,0 +1,96 @@
+
+
+<main>
+   <h1>Holiday Booking Form without bootstrap</h1>
+
+    <form action="https://httpbin.org/post" method="POST">
+
+      <!-- Input Box -->
+
+         <div class="form-floating mb-3">
+  <input type="text" class="form-control" id="floatingName" name="name" placeholder="Enter your full name">
+  <label for="floatingName">Full Name</label>
+</div>
+
+      <div class="form-floating mb-3">
+  <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+  <label for="floatingInput">Email address</label>
+</div>
+<div class="form-floating">
+  <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+  <label for="floatingPassword">Password</label>
+</div>
+
+      <!-- Password -->
+      <div>
+        <label class="form-label" for="password">Account Password:</label>
+        <input type="text" class="form-control-plaintext" id="password" name="password" value="DemoPassword123" readonly>
+      </div>
+      <!-- Text Area -->
+      <div>
+        <label class="form-label" for="comments">Special Requests:</label>
+        <textarea class="form-control" id="comments" name="comments" rows="4" cols="40"></textarea>
+      </div>
+      <!-- Checkboxes -->
+      <fieldset class="form-group">
+        <legend>Extras</legend>
+
+        <input type="checkbox" id="breakfast" name="extras" value="Breakfast">
+        <label class="form-label" for="breakfast">Breakfast Included</label>
+
+        <input type="checkbox" id="parking" name="extras" value="Parking">
+        <label class="form-label" for="parking">Parking Space</label>
+      </fieldset>
+
+      <!-- Radio Buttons -->
+      <fieldset class="form-group">
+        <legend>Room Type</legend>
+
+        <input type="radio" id="single" name="room" value="Single">
+        <label class="form-label" for="single">Single Room</label>
+
+        <input type="radio" id="double" name="room" value="Double">
+        <label class="form-label" for="double">Double Room</label>
+
+        <input type="radio" id="family" name="room" value="Family">
+        <label class="form-label" for="family">Family Room</label>
+      </fieldset>
+
+      <!-- Select -->
+      <div>
+        <label class="form-label" for="destination">Destination:</label>
+        <select class="form-control" id="destination" name="destination">
+          <option value="">Choose a destination</option>
+          <option value="sligo">Sligo</option>
+          <option value="galway">Galway</option>
+          <option value="cork">Cork</option>
+          <option value="dublin">Dublin</option>
+        </select>
+       </div>
+
+
+        <!-- Multiple Select -->
+        <div>
+          <label class="form-label" for="activities">Activities (hold Ctrl/Cmd to select multiple):</label>
+          <select class="form-control" id="activities" name="activities" multiple size="4">
+            <option value="hiking">Hiking</option>
+            <option value="surfing">Surfing</option>
+            <option value="cycling">Cycling</option>
+            <option value="boat-trip">Boat Trip</option>
+          </select>
+        </div>
+
+            <div class="form-check form-switch mb-3">
+        <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault"
+        name="switchCheckDefault">
+        <label class="form-check-label" for="switchCheckDefault"
+         >Demo purposes only, this is a switch input</label>
+      </div>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Book Holiday">
+
+    </form>
+
+
+    </main>
