@@ -3,20 +3,12 @@
 
 <head>
     {{> _head}}
+    <script src="/js/menu.js" defer></script>
 </head>
 
 <body>
     {{{body}}}
     {{> _footer}}
-
-    <script>
-        const button = document.querySelector(".menu-toggle");
-        const nav = document.querySelector("nav");
-
-        button.addEventListener("click", () => {
-            nav.classList.toggle("show");
-        });
-    </script>
 </body>
 
 </html>
